@@ -38,6 +38,9 @@ const VIDEOS_T2 = {
   'aula2-p4': ['T2A2-PT4(OK).mp4'],
   'aula2-p5': ['T2A2-PT5(OK).mp4'],
   'aula2-p6': ['T2A2-PT6(OK).mp4'],
+  'aula3-p1': ['T2A3-PT1(OK).mp4'],
+  'aula3-p2': ['T2A3-PT2(OK).mp4'],
+  'aula3-p3': ['T2A3-PT3(OK).mp4'],
 };
 
 const VIDEO_CANDIDATES = { t1: VIDEOS_T1, t2: VIDEOS_T2 };
